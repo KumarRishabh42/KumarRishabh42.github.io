@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Kumar Rishabh</title>
-  <meta name="description" content="Kumar Rishabh, Tech Lead / Senior ML Engineer at Google, working on Workspace Intelligence and personalization for Gemini.">
+  <meta name="description" content="Kumar Rishabh, Tech Lead / Senior ML Engineer at Google within Workspace Intelligence, leading a team working on recursive self-improvement (RSI) for enterprise agents.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
@@ -19,16 +19,16 @@
     <!-- Bio: photo + name/tagline/about combined -->
     <header class="bio">
       <div class="profile">
-        <img class="avatar" src="assets/photo.jpg" alt="Kumar Rishabh" onerror="this.style.display='none'">
+        <img class="avatar" src="assets/photo.jpg" alt="Kumar Rishabh" onerror="this.closest('.bio').classList.add('no-photo'); this.parentElement.style.display='none';">
       </div>
       <div class="intro">
         <h1>Kumar Rishabh</h1>
         <p class="tagline">Tech Lead / Senior ML Engineer at Google — Workspace Intelligence</p>
         <p class="location">San Francisco, CA</p>
         <p>
-          I'm a Tech Lead / Senior ML Engineer at Google, currently working within Workspace Intelligence, which builds
-          agentic intelligence and personalization for Gemini. I focus on evals and harnesses, agentic systems,
-          and the self-improvement loops that feed into Gemini's post-training.
+          I'm a Tech Lead / Senior ML Engineer at Google within Workspace Intelligence, leading a ~10-engineer team
+          working on recursive self-improvement (RSI) for enterprise agents—spanning evals, harnesses, adversarial
+          self-play, and post-training loops for Gemini.
         </p>
         <p>
           I've spent almost a decade at Google, previously leading ML for YouTube Ads and founding the Sports
@@ -36,11 +36,12 @@
           Research, IIIT Hyderabad), which still shapes how I approach large-scale ML infrastructure today.
         </p>
         <ul class="icon-links">
-          <li><a href="mailto:hello@kumarrishabh.com" aria-label="Email"><i class="fa-solid fa-envelope"></i></a></li>
-          <li><a href="https://www.linkedin.com/in/kumar-rishabh/" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a></li>
-          <li><a href="https://github.com/KumarRishabh42" target="_blank" rel="noopener" aria-label="GitHub"><i class="fa-brands fa-github"></i></a></li>
-          <li><a href="https://scholar.google.com/citations?user=6rE_gOEAAAAJ&amp;hl=en" target="_blank" rel="noopener" aria-label="Google Scholar"><i class="ai ai-google-scholar"></i></a></li>
-          <li><a href="https://patents.google.com/?inventor=Kumar+Rishabh&amp;assignee=Google+Llc" target="_blank" rel="noopener" aria-label="Patents"><i class="fa-solid fa-lightbulb"></i></a></li>
+          <li><a href="mailto:hello@kumarrishabh.com" aria-label="Email" title="Email"><i class="fa-solid fa-envelope"></i></a></li>
+          <li><a href="https://www.linkedin.com/in/kumar-rishabh/" target="_blank" rel="noopener" aria-label="LinkedIn" title="LinkedIn"><i class="fa-brands fa-linkedin"></i></a></li>
+          <li><a href="https://github.com/KumarRishabh42" target="_blank" rel="noopener" aria-label="GitHub" title="GitHub"><i class="fa-brands fa-github"></i></a></li>
+          <li><a href="https://scholar.google.com/citations?user=6rE_gOEAAAAJ&amp;hl=en" target="_blank" rel="noopener" aria-label="Google Scholar" title="Google Scholar"><i class="ai ai-google-scholar"></i></a></li>
+          <li><a href="https://patents.google.com/?inventor=Kumar+Rishabh&amp;assignee=Google+Llc" target="_blank" rel="noopener" aria-label="Patents" title="Patents"><i class="fa-solid fa-lightbulb"></i></a></li>
+          <li><a href="resume/Kumar_Rishabh_CV.pdf" target="_blank" rel="noopener" aria-label="Resume" title="Resume"><i class="ai ai-cv"></i></a></li>
         </ul>
       </div>
     </header>
@@ -50,6 +51,16 @@
     <!-- Selected Work -->
     <section class="work">
       <h2>Selected Work</h2>
+
+      <div class="work-item">
+        <h3>Tech Lead, Enterprise Agent RSI — Workspace Intelligence</h3>
+        <p>Tech Lead of a ~10-engineer team working on recursive self-improvement (RSI) for enterprise agents and Gemini post-training.</p>
+        <ul>
+          <li>Co-architected a 3-role cloud-sandboxed adversarial self-play loop to train generalizable enterprise agent policies.</li>
+          <li>Built a self-evolving evaluation and distillation pipeline, including a two-sided benchmark and autorater engine, autonomous quality evaluation fleet, and Teacher-to-Production agent distillation.</li>
+          <li>Built multi-corpus enterprise retrieval and retry controls across Docs, Gmail, Drive, Chat, and Calendar to improve reliability and multi-turn latency.</li>
+        </ul>
+      </div>
 
       <div class="work-item">
         <h3>Tech Lead, YouTube Ads ML</h3>
@@ -90,7 +101,7 @@
 
       <div class="work-item">
         <h3>Patents in Machine Learning, Generative AI &amp; ML Infra</h3>
-        <p>Multiple patents issued spanning machine learning, generative AI, and ML infrastructure for content serving.</p>
+        <p>Six U.S. and international patent families assigned to Google LLC (1 granted U.S. patent, 5 pending) spanning machine learning, generative AI, and ML infrastructure for content serving.</p>
         <ul>
           <li>Privacy-preserving machine learning and differential privacy techniques.</li>
           <li>Generative dataset and configuration pipelines for content serving systems.</li>
@@ -116,7 +127,10 @@
 
     <!-- Footer -->
     <footer class="footer">
-      <a class="email-button" href="mailto:hello@kumarrishabh.com">hello@kumarrishabh.com</a>
+      <div class="footer-actions">
+        <a class="email-button" href="mailto:hello@kumarrishabh.com">hello@kumarrishabh.com</a>
+        <a class="resume-button" href="resume/Kumar_Rishabh_CV.pdf" target="_blank" rel="noopener">Resume</a>
+      </div>
       <p class="copyright">&copy; 2026 Kumar Rishabh</p>
     </footer>
 

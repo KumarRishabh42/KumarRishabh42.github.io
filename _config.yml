@@ -1,0 +1,6 @@
+# Exclude source/internal files from being served on kumarrishabh.com.
+# Note: GitHub Pages (Jekyll 3.x) matches exact paths in `exclude`, not globs.
+exclude:
+  - resume/Kumar_Rishabh_CV.tex
+  - CLAUDE.md
+  - README.md

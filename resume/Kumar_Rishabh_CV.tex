@@ -1,0 +1,160 @@
+\documentclass[10pt,letterpaper]{article}
+
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{charter}
+\usepackage[margin=0.65in, top=0.6in, bottom=0.6in]{geometry}
+\usepackage{titlesec}
+\usepackage{enumitem}
+\usepackage{tabularx}
+\usepackage{xcolor}
+\usepackage[hidelinks,colorlinks=true]{hyperref}
+
+\definecolor{accent}{HTML}{1A4B84}
+\definecolor{darktext}{HTML}{1F2937}
+\definecolor{muted}{HTML}{4B5563}
+\definecolor{rulecolor}{HTML}{CBD5E1}
+
+\hypersetup{
+    urlcolor=accent,
+    linkcolor=accent,
+    pdfauthor={Kumar Rishabh},
+    pdftitle={Kumar Rishabh - Curriculum Vitae}
+}
+
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\renewcommand{\baselinestretch}{1.09}
+\hyphenpenalty=10000
+\exhyphenpenalty=10000
+\emergencystretch=1.5em
+\color{darktext}
+
+% Section formatting
+\titleformat{\section}
+  {\large\bfseries\scshape\color{accent}}
+  {}{0em}{}
+  [\vspace{-4pt}{\color{rulecolor}\titlerule[0.8pt]}\vspace{3pt}]
+\titlespacing*{\section}{0pt}{11pt}{4.5pt}
+
+% Clean, airy lists
+\setlist[itemize]{leftmargin=1.35em, itemsep=3pt, topsep=2.5pt, parsep=0pt}
+\setlist[enumerate]{leftmargin=1.45em, itemsep=3pt, topsep=2.5pt, parsep=0pt}
+
+\newcommand{\roleheader}[4]{%
+  \vspace{3.5pt}
+  \noindent\textbf{#1} \hfill \textbf{\color{muted}#2}\\
+  {\itshape\color{muted}#3} \hfill {\itshape\color{muted}#4}\vspace{1.5pt}
+}
+
+\newcommand{\subrole}[2]{%
+  \vspace{3.5pt}
+  \noindent\textbf{#1} \hfill {\itshape\color{muted}#2}\vspace{1.5pt}
+}
+
+\begin{document}
+
+% -------------------- HEADER --------------------
+\begin{center}
+    {\LARGE\bfseries Kumar Rishabh} \\[2.5pt]
+    {\small\color{muted} Tech Lead \& Senior Machine Learning Engineer} \\[3.5pt]
+    {\small
+    Mountain View, CA \enspace$\cdot$\enspace
+    \href{mailto:hello@kumarrishabh.com}{hello@kumarrishabh.com} \\[2pt]
+    \href{https://kumarrishabh.com}{\textbf{kumarrishabh.com}} \enspace$\cdot$\enspace
+    \href{https://patents.google.com/?inventor=Kumar+Rishabh&assignee=Google+Llc}{\textbf{Google Patents}} \enspace$\cdot$\enspace
+    \href{https://scholar.google.com/citations?user=6rE_gOEAAAAJ&hl=en}{\textbf{Google Scholar}} \enspace$\cdot$\enspace
+    \href{https://openreview.net/profile?id=~KR1}{\textbf{OpenReview}} \enspace$\cdot$\enspace
+    \href{https://www.linkedin.com/in/kumar-rishabh/}{\textbf{LinkedIn}} \enspace$\cdot$\enspace
+    \href{https://github.com/KumarRishabh42}{\textbf{GitHub}}
+    }
+\end{center}
+\vspace{-2pt}
+
+% -------------------- SUMMARY --------------------
+\section{Summary}
+Tech Lead and Senior Machine Learning Engineer at Google (\textbf{9+ years} experience) building \textbf{autonomous AI agents, recursive self-improvement (RSI), self-play and evaluation loops, generative retrieval, and privacy-preserving ML} for large-scale production systems across Workspace, YouTube, Ads, and Search. Named inventor on \textbf{6 U.S.\ and international patent families} (1 granted U.S.\ patent), invited peer reviewer for \textbf{ACL Rolling Review (ARR), NAACL, and COLM}, and \textbf{Google Tech Impact Award winner}.
+
+% -------------------- EXPERIENCE --------------------
+\section{Experience}
+
+\roleheader{Google LLC}{Mountain View, CA, USA}{Senior Software Engineer, Tech Lead}{Nov 2023 -- Present}
+\begin{itemize}
+    \item \textbf{Tech Lead, Workspace Intelligence: Enterprise Agent RSI \& Gemini Post-Training} {\color{muted}(May 2026 -- Present)}: Tech Lead of a $\sim$10-engineer team working on recursive self-improvement (RSI) for enterprise agents.
+    \begin{itemize}[leftmargin=1.15em, itemsep=2pt, topsep=2pt]
+        \item \textit{Adversarial Self-Play}: Co-architected a 3-role cloud-sandboxed self-play loop to train generalizable enterprise agent policies for Gemini post-training.
+        \item \textit{Self-Evolving Evaluation \& Distillation}: Built a two-sided benchmark and autorater engine, an autonomous quality evaluation fleet, and \textit{Teacher-to-Production} agent distillation.
+        \item \textit{Multi-Corpus Grounding}: Built multi-corpus enterprise retrieval and retry controls across Docs, Gmail, Drive, Chat, and Calendar to improve reliability and multi-turn latency.
+    \end{itemize}
+    \item \textbf{Founding Engineer \& Tech Lead, YouTube LLM Generative Retrieval} {\color{muted}(Jul 2024 -- May 2026)}: Led a $\sim$10-engineer ML team building LLM generative retrieval, ranking, and SFT serving pipelines across multiple production launches.
+    \item \textbf{Tech Lead, Privacy-Preserving Graph Representations} {\color{muted}(Oct 2023 -- Jul 2024)}: Built cross-surface privacy-compliant user representations and distributed graph clustering, improving unified model quality across surfaces.
+\end{itemize}
+
+\vspace{2pt}
+\noindent{\itshape\color{muted}Software Engineer III, Tech Lead} \hfill {\itshape\color{muted}Aug 2021 -- Oct 2023}
+\begin{itemize}
+    \item \textbf{Tech Lead, Privacy-Durable Transfer Learning}: Built cross-domain transfer learning across multiple Google Display Network launches (\textbf{Google Tech Impact Award winner}).
+    \item \textbf{Contextual Ranking \& Calibration}: Built hybrid collaborative-semantic filtering models and continuous probability calibration across YouTube and Display models.
+\end{itemize}
+
+\roleheader{Google India Pvt.\ Ltd.}{Bengaluru, India}{Software Engineer III (2020--2021) \& Software Engineer II (2017--2020)}{Jul 2017 -- Aug 2021}
+\begin{itemize}
+    \item \textbf{Founding Engineer, Sports on Google Search}: Launched 50+ features and low-latency live sports video ingestion across 4,000+ leagues.
+    \item \textbf{Google Research}: Extended neural and structural app-similarity models for Google Play recommendations.
+\end{itemize}
+
+\subrole{Prior Research \& Open-Source Fellowships}{2013 -- 2016}
+\begin{itemize}
+    \item \textbf{Meta Platforms, SWE Intern (Network Research)} {\color{muted}(2015)}: Built SDN automation for hyperscale datacenter networks.
+    \item \textbf{5x Open-Source Fellow}: \textbf{3x Linux Foundation} (OpenDaylight, OPNFV) and \textbf{2x Google Summer of Code} (Canonical Ceph, OpenStack).
+\end{itemize}
+
+\newpage
+
+% -------------------- PATENTS --------------------
+\section{Patents and Patent Applications}
+\noindent{\small\color{muted} Six U.S.\ \& international patent families assigned to Google LLC (1 granted U.S.\ patent, 5 pending; \href{https://patents.google.com/?inventor=Kumar+Rishabh&assignee=Google+Llc}{\textbf{Google Patents Portfolio}}):}
+\begin{enumerate}
+    \item \textbf{Kumar Rishabh}, W.\ Huang, Z.\ Liu. \textit{Resource-efficient delivery of relevant content}. \textbf{US 12,777,226 B2} (Granted Oct~2026), \href{https://patents.google.com/patent/US20250274636A1/en}{\textbf{US 2025/0274636 A1}}, \href{https://patents.google.com/patent/WO2024191409A1/en}{\textbf{WO 2024/191409 A1}}.
+    \item W.\ Huang, Z.\ Liu, L.\ Wang, \textbf{Kumar Rishabh}. \textit{Enhanced machine learning techniques using differential privacy and selective data aggregation}. \href{https://patents.google.com/patent/US20250111272A1/en}{\textbf{US 2025/0111272 A1}}, \href{https://patents.google.com/patent/EP4473453A1/en}{\textbf{EP 4473453 A1}}, \href{https://patents.google.com/patent/WO2024226035A1/en}{\textbf{WO 2024/226035 A1}}.
+    \item W.\ Huang, D.\ V.\ Guthrie, \textbf{Kumar Rishabh}, L.\ Zhang, C.\ Yue. \textit{Privacy preserving transfer learning}.\\
+    \href{https://patents.google.com/patent/US20240273401A1/en}{\textbf{US 2024/0273401 A1}}, \href{https://patents.google.com/patent/EP4494018A1/en}{\textbf{EP 4494018 A1}}, \href{https://patents.google.com/patent/WO2024173202A1/en}{\textbf{WO 2024/173202 A1}}.
+    \item W.\ Huang, Z.\ Liu, L.\ Wang, \textbf{Kumar Rishabh}. \textit{Digital component provision based on contextual feature driven audience interest profiles}. \href{https://patents.google.com/patent/US20250094508A1/en}{\textbf{US 2025/0094508 A1}}, \href{https://patents.google.com/patent/EP4469915A1/en}{\textbf{EP 4469915 A1}}, \href{https://patents.google.com/patent/CN118786424A/en}{\textbf{CN 118786424 A}}, \href{https://patents.google.com/patent/WO2024155276A1/en}{\textbf{WO 2024/155276 A1}}.
+    \item \textbf{Kumar Rishabh}, W.\ Huang, Z.\ Liu. \textit{Configuration based dataset generation for content serving systems}.\\
+    \href{https://patents.google.com/patent/US20250265359A1/en}{\textbf{US 2025/0265359 A1}}, \href{https://patents.google.com/patent/EP4497074A1/en}{\textbf{EP 4497074 A1}}, \href{https://patents.google.com/patent/WO2024151256A1/en}{\textbf{WO 2024/151256 A1}}.
+    \item \textbf{Kumar Rishabh}, W.\ Huang, L.\ Wang, Z.\ Liu. \textit{Prediction data calibration for content distribution}.\\
+    \textbf{US 2026/0320429 A1}, \href{https://patents.google.com/patent/EP4689932A1/en}{\textbf{EP 4689932 A1}}, \href{https://patents.google.com/patent/WO2025144479A1/en}{\textbf{WO 2025/144479 A1}}.
+\end{enumerate}
+
+% -------------------- PEER REVIEW & AWARDS --------------------
+\section{Peer Review \& Awards}
+\begin{itemize}
+    \item \textbf{Conference Peer Reviewer (\href{https://openreview.net/profile?id=~KR1}{OpenReview})}: Invited peer reviewer for \textbf{ACL Rolling Review (ARR)}, \textbf{NAACL}, and \textbf{COLM}.
+    \item \textbf{Awards}: \textbf{Google Tech Impact Award winner} for privacy-preserving cross-domain transfer learning at global scale.
+\end{itemize}
+
+% -------------------- PUBLICATIONS --------------------
+\section{Publications}
+\begin{enumerate}
+    \item P.\ Goel, \textbf{Kumar Rishabh}, V.\ Varma. \textit{An Alternate Load Distribution Scheme in DHTs}. \textbf{IEEE CloudCom 2017}, pp.\ 218--222. \href{https://scholar.google.com/citations?view_op=view_citation&hl=en&user=6rE_gOEAAAAJ&citation_for_view=6rE_gOEAAAAJ:u5HHmVD_uO8C}{[Scholar]}
+    \item \textbf{Kumar Rishabh}, V.\ Mehta, T.\ Jha, V.\ Varma. \textit{HetStore: A Platform for IO Workload Assignment in a Heterogeneous Storage Environment}. \textbf{IEEE CCEM 2016}. \href{https://scholar.google.com/citations?view_op=view_citation&hl=en&user=6rE_gOEAAAAJ&citation_for_view=6rE_gOEAAAAJ:d1gkVwhDpl0C}{[Scholar]}
+    \item V.\ Mehta, \textbf{Kumar Rishabh}, R.\ Raja, V.\ Varma. \textit{MultiStack: Multi-Cloud Big Data Research Framework/Platform}. \textbf{IEEE CCEM 2016}. \href{https://scholar.google.com/citations?view_op=view_citation&hl=en&user=6rE_gOEAAAAJ&citation_for_view=6rE_gOEAAAAJ:u-x6o8ySG0sC}{[Scholar]}
+\end{enumerate}
+
+% -------------------- TECHNICAL AREAS --------------------
+\section{Technical Areas}
+\begin{itemize}
+    \item \textbf{AI \& ML}: Autonomous Agents, Recursive Self-Improvement (RSI), Multi-Agent Self-Play, Iterative Evaluation \& Post-Training Loops, Agent Evals \& Autoraters, Multi-Corpus Grounding, LLM Post-Training \& SFT, Differential Privacy, Transfer Learning, Graph Representation Learning.
+    \item \textbf{Systems \& Languages}: Python, Java, C++, Go, SQL, JAX, TensorFlow, PyTorch, TPUs, Distributed Serving \& Storage, Spanner, Ceph, SDN.
+\end{itemize}
+
+% -------------------- EDUCATION --------------------
+\section{Education}
+\noindent\textbf{International Institute of Information Technology, Hyderabad (IIIT Hyderabad)} \hfill \textbf{\color{muted}Hyderabad, India}
+\begin{itemize}
+    \item \textbf{Master of Science by Research in Computer Science and Engineering} \hfill {\color{muted}2015 -- 2017 (Conferred Dec 2019)}\\
+    {\small Thesis: \textit{Leveraging Heterogeneity and Multiplicity in Cloud Storage Systems} (Advisor: Prof.\ Vasudeva Varma)}
+    \item \textbf{Bachelor of Technology (Honors) in Computer Science and Engineering} {\color{muted}(Dean's List)} \hfill {\color{muted}2011 -- 2015}
+\end{itemize}
+
+\end{document}

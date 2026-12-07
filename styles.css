@@ -42,6 +42,10 @@ body {
   margin-bottom: 3rem;
 }
 
+.bio.no-photo {
+  grid-template-columns: 1fr;
+}
+
 .profile {
   position: sticky;
   top: 3rem;
@@ -184,20 +188,40 @@ body {
   color: var(--color-text-muted);
 }
 
-.footer a.email-button {
-  display: inline-block;
+.footer-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
   margin-bottom: 1rem;
+}
+
+.footer a.email-button,
+.footer a.resume-button {
+  display: inline-block;
   padding: 0.5rem 1.25rem;
-  border: 1px solid var(--color-accent);
   border-radius: 999px;
-  color: var(--color-accent);
   text-decoration: none;
-  transition: background-color 0.15s ease, color 0.15s ease;
+  transition: background-color 0.15s ease, border-color 0.15s ease, color 0.15s ease;
+}
+
+.footer a.email-button {
+  border: 1px solid var(--color-accent);
+  color: var(--color-accent);
 }
 
 .footer a.email-button:hover {
   background-color: var(--color-accent);
   color: #fff;
+}
+
+.footer a.resume-button {
+  border: 1px solid var(--color-border);
+  color: var(--color-text);
+}
+
+.footer a.resume-button:hover {
+  border-color: var(--color-accent);
+  color: var(--color-accent);
 }
 
 .footer p {
